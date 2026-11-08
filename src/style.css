@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./lib/base.css";
 
 @theme {
   --color-ink: #18222d;
@@ -11,3 +12,53 @@
   --font-sans: "Manrope", system-ui, sans-serif;
   --ease-out-expo: cubic-bezier(.16, 1, .3, 1);
 }
+
+:root { --focus: var(--color-plum); --cursor: #fbfaf8; --cursor-active: #a9bdc9; --cursor-label: #18222d; }
+
+@layer base {
+  body { @apply bg-paper text-ink font-sans antialiased; }
+}
+
+/* Header: light over the hero, solid once the page scrolls */
+[data-header] { color: var(--color-paper); }
+[data-header].is-scrolled, .menu-open [data-header] { color: var(--color-ink); background: rgb(251 250 248 / .86); backdrop-filter: blur(14px); }
+.menu-open [data-header] { background: transparent; backdrop-filter: none; color: var(--color-paper); }
+[data-header] .btn-header { background: var(--color-paper); color: var(--color-ink); }
+[data-header].is-scrolled .btn-header { background: var(--color-ink); color: var(--color-paper); }
+
+/* Hero wordmark: sized so LUNARIA spans the frame on any width */
+.wordmark { font-family: var(--font-display); font-weight: 800; font-size: 17.4vw; line-height: .78; letter-spacing: -.055em; white-space: nowrap; }
+.wordmark .char { display: inline-block; }
+
+/* Booking pieces */
+.chip { @apply rounded-full border border-ink/15 px-4 py-2 text-sm font-semibold transition-colors; }
+.chip[aria-pressed="true"] { @apply border-ink bg-ink text-paper; }
+.option { display: block; cursor: pointer; }
+.option-box { @apply flex items-center gap-4 rounded-2xl border border-ink/12 bg-white p-4 transition-colors; }
+.peer:checked + .option-box { @apply border-ink bg-ink text-paper; }
+.peer:focus-visible + .option-box { outline: 2px solid var(--color-plum); outline-offset: 2px; }
+.date-chip { @apply w-16 rounded-2xl border border-ink/12 bg-white py-3 text-center transition-colors; }
+.date-chip[aria-pressed="true"] { @apply border-ink bg-ink text-paper; }
+.slot { @apply rounded-xl border border-ink/12 bg-white py-3 text-sm font-semibold transition-colors; }
+.slot[aria-pressed="true"] { @apply border-plum bg-plum text-paper; }
+.slot:disabled { @apply cursor-not-allowed border-transparent bg-ink/5 text-ink/30 line-through; }
+.field { @apply w-full rounded-2xl border border-ink/12 bg-white px-4 py-3.5 text-base outline-none transition-colors; }
+.field:focus { @apply border-plum; }
+
+/* Services list: floating preview follows the pointer on desktop */
+.svc-preview { position: fixed; left: 0; top: 0; z-index: 30; width: 260px; aspect-ratio: 4/5; pointer-events: none; border-radius: 20px; overflow: hidden; opacity: 0; transform: scale(.8); transition: opacity .35s, transform .5s var(--ease-out-expo); }
+.svc-preview.is-on { opacity: 1; transform: scale(1); }
+.svc-preview img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Lookbook cards */
+.look img { transition: transform 1.2s var(--ease-out-expo); }
+.look:hover img { transform: scale(1.05); }
+
+/* Team portraits turn to colour on hover */
+.team-card img { filter: grayscale(1); transition: filter .6s ease, transform 1s var(--ease-out-expo); }
+.team-card:hover img, .team-card:focus-within img { filter: grayscale(0); transform: scale(1.04); }
+
+/* Inner pages start with a solid header */
+.page-solid [data-header] { color: var(--color-ink); background: rgb(251 250 248 / .86); backdrop-filter: blur(14px); }
+.page-solid [data-header] .btn-header { background: var(--color-ink); color: var(--color-paper); }
+.page-solid.menu-open [data-header] { color: var(--color-paper); background: transparent; backdrop-filter: none; }
