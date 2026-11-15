@@ -223,6 +223,64 @@
       </div>
     </section>
 
+    <!-- Reviews -->
+    <section class="py-16 md:py-28" data-row>
+      <div class="mx-auto flex max-w-[1600px] items-end justify-between gap-6 px-5 lg:px-8">
+        <h2 data-split class="font-display text-[clamp(2.4rem,8vw,6.5rem)] leading-[0.95] tracking-tight">Відгуки</h2>
+        <p class="text-right text-sm text-ink/60"><span class="block font-display text-3xl text-ink">4,9</span>320 відгуків у Google</p>
+      </div>
+      <div data-row-track class="row-track mt-10 gap-4 px-5 scroll-px-5 lg:px-8 lg:scroll-px-8">
+        <blockquote class="flex w-[82vw] max-w-md flex-col justify-between gap-10 rounded-3xl bg-skin p-6 md:p-8">
+          <p class="text-lg leading-relaxed">Нарешті знайшла колористку, яка не перепалює. Аліна півгодини розпитувала, як я укладаюсь, і зробила блонд, з яким я сама справляюсь вранці.</p>
+          <footer class="text-sm"><b>Катерина</b><span class="text-ink/60">, фарбування airtouch</span></footer>
+        </blockquote>
+        <blockquote class="flex w-[82vw] max-w-md flex-col justify-between gap-10 rounded-3xl bg-mist p-6 md:p-8">
+          <p class="text-lg leading-relaxed">Ходжу до Ії на догляд вже два роки. Без продажу баночок, просто чесно каже, що потрібно шкірі зараз.</p>
+          <footer class="text-sm"><b>Наталія</b><span class="text-ink/60">, доглядова чистка</span></footer>
+        </blockquote>
+        <blockquote class="flex w-[82vw] max-w-md flex-col justify-between gap-10 rounded-3xl bg-ink p-6 text-paper md:p-8">
+          <p class="text-lg leading-relaxed">Записався онлайн о 23:00 на ранок, о 9 вже передзвонили. Марко стриже швидко і без зайвих розмов, як я люблю.</p>
+          <footer class="text-sm"><b>Олександр</b><span class="text-paper/60">, чоловіча стрижка</span></footer>
+        </blockquote>
+        <blockquote class="flex w-[82vw] max-w-md flex-col justify-between gap-10 rounded-3xl bg-sky/50 p-6 md:p-8">
+          <p class="text-lg leading-relaxed">Манікюр тримається три тижні, Дарина акуратна до кутиків. Плюс тут дуже світло і пахне не ацетоном.</p>
+          <footer class="text-sm"><b>Софія</b><span class="text-ink/60">, манікюр з покриттям</span></footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Gift certificate -->
+    <section id="gift" class="mx-auto max-w-[1600px] px-5 pb-16 md:pb-28 lg:px-8">
+      <div class="grid items-center gap-12 overflow-hidden rounded-[28px] bg-plum px-5 py-12 text-paper md:grid-cols-2 md:px-14 md:py-20">
+        <div>
+          <h2 data-split class="font-display text-[clamp(2.2rem,6vw,4.6rem)] leading-[0.98] tracking-tight">Подарунок, який точно стане в пригоді</h2>
+          <p class="mt-5 max-w-md text-paper/75">Діє на будь-яку послугу 6 місяців. Забрати можна в салоні у конверті або отримати електронний у Telegram.</p>
+          <fieldset class="mt-8">
+            <legend class="text-sm font-semibold">Номінал</legend>
+            <div class="mt-3 flex flex-wrap gap-2">
+              <label class="cursor-pointer"><input type="radio" name="gift" value="1000" class="peer sr-only" checked /><span class="block rounded-full border border-paper/30 px-5 py-2.5 font-semibold peer-checked:bg-paper peer-checked:text-plum peer-focus-visible:outline-2 peer-focus-visible:outline-paper">1 000 ₴</span></label>
+              <label class="cursor-pointer"><input type="radio" name="gift" value="2000" class="peer sr-only" /><span class="block rounded-full border border-paper/30 px-5 py-2.5 font-semibold peer-checked:bg-paper peer-checked:text-plum peer-focus-visible:outline-2 peer-focus-visible:outline-paper">2 000 ₴</span></label>
+              <label class="cursor-pointer"><input type="radio" name="gift" value="3000" class="peer sr-only" /><span class="block rounded-full border border-paper/30 px-5 py-2.5 font-semibold peer-checked:bg-paper peer-checked:text-plum peer-focus-visible:outline-2 peer-focus-visible:outline-paper">3 000 ₴</span></label>
+              <label class="cursor-pointer"><input type="radio" name="gift" value="5000" class="peer sr-only" /><span class="block rounded-full border border-paper/30 px-5 py-2.5 font-semibold peer-checked:bg-paper peer-checked:text-plum peer-focus-visible:outline-2 peer-focus-visible:outline-paper">5 000 ₴</span></label>
+            </div>
+          </fieldset>
+          <a href="#booking" class="mt-8 inline-block rounded-full bg-paper px-7 py-4 font-semibold text-plum" data-magnetic>Замовити сертифікат</a>
+        </div>
+        <div class="grid place-items-center py-6">
+          <div id="gift-card" class="relative aspect-[1.6] w-full max-w-md -rotate-3 overflow-hidden rounded-3xl bg-sky p-6 text-ink shadow-[0_40px_80px_-30px_rgb(0_0_0/.5)] md:p-8">
+            <div class="absolute -right-16 -top-16 size-56 rounded-full bg-paper/40"></div>
+            <div class="absolute -bottom-24 right-10 size-56 rounded-full bg-skin/70"></div>
+            <div class="relative flex h-full flex-col justify-between">
+              <p class="font-display text-lg font-semibold">Lunaria</p>
+              <div>
+                <p class="text-sm text-ink/70">Подарунковий сертифікат</p>
+                <p id="gift-amount" class="font-display text-5xl tracking-tight md:text-6xl">1 000 ₴</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 </body>
 </html>
