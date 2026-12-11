@@ -1,0 +1,27 @@
+/* page CSS: only what the kit leaves to the page */
+.menu-group .t-label { margin: 0 0 var(--s-3); color: var(--ink); }
+#services .strip { margin-top: var(--s-7); }
+/* the head row: the h2 on the left line, its line and link from the split line, 56px to the content */
+.head-row { margin-bottom: 56px; align-items: start; }
+.head-row h2 { margin: 0; }
+.head-row p { margin: 0; }
+.head-row .link { white-space: nowrap; }
+#visit .pl-photo { --pl-r: 1; }
+@media (min-width: 1024px) and (max-width: 1279px) { #visit .pl-photo { --pl-r: .8; } }
+#book .t-lead { max-width: 36ch; }
+/* the offer at the tablet: two groups and the pair across, then three groups and the strip of four */
+@media (min-width: 640px) and (max-width: 1023px) {
+  #services .grid > .menu-group.span-3 { grid-column: auto / span 6; }
+  #services .grid > .pl-photo.span-3:not(.strip > *) { display: none; }
+  #services .grid > .menu-group.span-6 { grid-column: auto / span 6; }
+  #services .strip > .span-3 { grid-column: auto / span 3; }
+}
+/* a phone: the groups stacked, the pair left out (the strip shows the work), the strip two-up */
+@media (max-width: 639px) {
+  #services .grid > .pl-photo.span-3:not(.strip > *) { display: none; }
+  #services .strip > .span-3 { grid-column: auto / span 6; }
+  #services .strip { margin-top: var(--s-6); }
+  .head-row { margin-bottom: var(--s-6); }
+}
+@media (max-width: 1023px) { #visit .pl-photo { margin-top: var(--s-6); } }
+.credits > summary::after { content: "Джерела"; }

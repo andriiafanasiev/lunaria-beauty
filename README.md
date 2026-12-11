@@ -1,46 +1,41 @@
-# Lunaria · beauty salon website
+# Lunaria
 
-Two-page website for a fictional beauty salon in Kyiv. Built mobile first as a portfolio piece for small-business sites.
+One-page website concept for a beauty salon in Kyiv (Pechersk). Ukrainian copy, built mobile first.
 
 **Live:** https://andriiafanasiev.github.io/lunaria-beauty/
 
-## Pages
+## How it is built
 
-- **Home** (`index.html`): hero with an animated wordmark, services, lookbook, team, online booking, reviews, gift certificates
-- **Prices** (`prices.html`): full price list with sticky category navigation and instant search
+The page follows the [taste-skill](https://github.com/leonxlnx/taste-skill) design system (MIT): every section is exactly one or two screens tall, every block sits on one 12-column grid with equal edges, and motion is limited to three layers:
 
-## Highlights
+1. the hero enters once on load,
+2. one scroll moment: picture-develops (the visit photograph develops like a print),
+3. hover and press feedback on every link, button and linked photo.
 
-- Four-step online booking: service, master, date and time slots, contacts. Can be opened pre-filled from the price page (`?service=`) or from a team card
-- Pinned horizontal lookbook on desktop, native swipe rows on phones
-- Services list with a floating photo preview that follows the cursor
-- Gift certificate card that reacts to the chosen amount
-- Smooth scrolling (Lenis), line-by-line heading reveals and scroll-scrubbed text (GSAP + SplitText)
-- Sticky booking button on phones, full-screen animated menu
-- Accessible tabs and forms, visible focus, `prefers-reduced-motion` respected
+Nothing fades in on scroll, there is no smooth-scroll library and no parallax. With reduced motion the page is static.
+
+Sections: a visit block with hours, a two-screen price list with a photo pair and a detail strip, a booking form in the closing screen.
 
 ## Stack
 
-Vite (multi-page), Tailwind CSS v4, GSAP, Lenis, vanilla JS modules. Fonts: Unbounded and Manrope. Photos: Unsplash.
+Plain HTML and CSS with the kit's own scripts, no build step. The files in `assets/` are the taste-skill kit, copied unchanged; `page.css` holds the few rules specific to this page. Type: EB Garamond and Jost from Google Fonts. Photos: Unsplash.
 
 ```
-src/
-  data.js       services, prices and team
-  booking.js    booking flow
-  main.js       home page
-  prices.js     price page
-  lib/          shared motion and UI helpers
+index.html     the page
+page.css       page-specific rules
+assets/        taste-skill kit (system, motion, layout, moments)
+favicon.svg
 ```
 
 ## Run locally
 
 ```bash
-npm install
-npm run dev
+python3 -m http.server 8000
+# open http://localhost:8000
 ```
 
-`npm run build` outputs a static site to `dist/`. Every push to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`.
+Deployed to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
 
 ## Notes
 
-The brand, team, reviews and prices are made up. Forms do not send data anywhere. Content is in Ukrainian.
+This is a concept: prices and opening hours are placeholders marked with `data-assumed` in the markup, the booking form sends to a `.example` address, and the photographs stand in for the client's own.
