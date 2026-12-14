@@ -3,210 +3,167 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Lunaria · Hair, skin & nails in Pechersk, Kyiv</title>
-    <meta name="description" content="Beauty salon in Pechersk, Kyiv: haircuts, colour, skin care, make-up and nails. Open daily 9:00 to 21:00, book online in under a minute." />
-    <meta name="theme-color" content="#11141c" />
-    <meta property="og:title" content="Lunaria · Beauty salon in Pechersk, Kyiv" />
-    <meta property="og:description" content="Hair, skin and nails under one calm roof. Book online in under a minute." />
-    <meta property="og:image" content="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1200&h=630&q=80" />
+    <title>Lunaria · Hair, skin and nails studio in Pechersk, Kyiv</title>
+    <meta name="description" content="A beauty studio in Pechersk: haircuts, colour, facials, make-up and nails. Open every day, book online in a minute." />
+    <meta name="theme-color" content="#efe6e1" />
+    <meta property="og:title" content="Lunaria · Beauty studio in Pechersk" />
+    <meta property="og:description" content="Hair, skin and nails, done slowly. Book online in a minute." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1728463087277-97c8d8c7b6a4?auto=format&fit=crop&w=1200&h=630&q=80" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Prata&family=Jost:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="preconnect" href="https://images.unsplash.com" />
     <script>document.documentElement.classList.add('js')</script>
     <script type="module" src="/src/main.js"></script>
   </head>
-  <body class="bg-pearl font-sans text-ink antialiased">
-    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-moon focus:px-4 focus:py-2 focus:text-night" data-t="skip">Skip to content</a>
+  <body class="bg-blush font-sans text-espresso antialiased">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-full focus:bg-espresso focus:px-4 focus:py-2 focus:text-porcelain" data-t="skip">Skip to content</a>
 
-    <!-- Header -->
-    <header data-header class="fixed inset-x-0 top-0 z-50 text-pearl">
-      <div class="mx-auto flex h-18 max-w-[1440px] items-center justify-between gap-6 px-5 lg:h-22 lg:px-10">
-        <a href="#top" class="logo flex items-center gap-3" aria-label="Lunaria, home">
-          <svg class="size-8 text-moon" viewBox="0 0 32 32" aria-hidden="true"><defs><mask id="crescent"><rect width="32" height="32" fill="#fff" /><circle cx="21" cy="12" r="10" fill="#000" /></mask></defs><circle cx="16" cy="16" r="13" fill="currentColor" mask="url(#crescent)" /><circle cx="25.5" cy="6.5" r="1.6" fill="currentColor" /></svg>
-          <span class="font-display text-[1.65rem] font-medium leading-none tracking-[0.16em]">LUNARIA</span>
-        </a>
+    <header data-header class="fixed inset-x-0 top-0 z-50">
+      <div class="mx-auto grid h-18 max-w-[1600px] grid-cols-[1fr_auto_1fr] items-center gap-6 px-4 lg:h-20 lg:px-8">
         <nav class="hidden items-center gap-8 text-[15px] lg:flex" aria-label="Main">
           <a class="nav-link" href="#services" data-t="nav.services">Services</a>
           <a class="nav-link" href="#team" data-t="nav.team">Team</a>
-          <a class="nav-link" href="#prices" data-t="nav.prices">Prices</a>
           <a class="nav-link" href="#work" data-t="nav.work">Work</a>
-          <a class="nav-link" href="#visit" data-t="nav.visit">Visit</a>
+          <a class="nav-link" href="#visit" data-t="nav.visit">Contacts</a>
         </nav>
-        <div class="flex items-center gap-3">
-          <div class="lang hidden sm:flex" role="group" aria-label="Language">
-            <button type="button" data-lang="en">EN</button><button type="button" data-lang="uk">UA</button>
-          </div>
-          <a href="#book" class="btn btn-moon hidden md:inline-flex" data-magnetic data-t="cta.book">Book a visit</a>
-          <button type="button" data-menu-btn aria-expanded="false" aria-controls="menu" aria-label="Open menu" class="grid size-11 place-items-center rounded-full border border-pearl/25 lg:hidden">
+        <a href="#top" class="col-start-1 flex items-center gap-2.5 justify-self-start lg:col-start-2 lg:justify-self-center" aria-label="Lunaria, home">
+          <svg class="size-6 text-plum" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.2 2.6a9.6 9.6 0 1 0 6.2 16.3A8.4 8.4 0 0 1 15.2 2.6z" fill="currentColor" /></svg>
+          <span class="font-display text-[1.65rem] leading-none tracking-[0.02em]">Lunaria</span>
+        </a>
+        <div class="col-start-3 flex items-center justify-end gap-2">
+          <div class="lang hidden sm:inline-flex" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="uk">UA</button></div>
+          <a href="#book" class="btn btn-plum hidden md:inline-flex" data-magnetic data-t="cta.book">Book a visit</a>
+          <button type="button" data-menu-btn aria-expanded="false" aria-controls="menu-panel" aria-label="Open menu" class="grid size-11 place-items-center rounded-full bg-espresso text-porcelain lg:hidden">
             <span class="grid gap-[5px]"><span class="bar block h-px w-5 bg-current"></span><span class="bar block h-px w-5 bg-current"></span></span>
           </button>
         </div>
       </div>
     </header>
 
-    <!-- Mobile menu -->
-    <div id="menu" data-menu class="fixed inset-0 z-40 flex flex-col justify-between bg-night px-5 pb-10 pt-28 text-pearl lg:hidden">
-      <nav class="grid gap-1 font-display text-[3.2rem] leading-[1.1]" aria-label="Mobile">
+    <div id="menu-panel" data-menu class="fixed inset-0 z-40 flex flex-col justify-between bg-blush px-5 pb-10 pt-28 lg:hidden">
+      <nav class="grid gap-3 font-display text-[2.7rem] leading-[1.1]" aria-label="Mobile">
         <span class="overflow-hidden"><a data-menu-item class="block" href="#services" data-t="nav.services">Services</a></span>
         <span class="overflow-hidden"><a data-menu-item class="block" href="#team" data-t="nav.team">Team</a></span>
-        <span class="overflow-hidden"><a data-menu-item class="block" href="#prices" data-t="nav.prices">Prices</a></span>
         <span class="overflow-hidden"><a data-menu-item class="block" href="#work" data-t="nav.work">Work</a></span>
-        <span class="overflow-hidden"><a data-menu-item class="block" href="#visit" data-t="nav.visit">Visit</a></span>
+        <span class="overflow-hidden"><a data-menu-item class="block" href="#visit" data-t="nav.visit">Contacts</a></span>
       </nav>
       <div class="grid gap-5">
-        <a href="#book" class="btn btn-moon justify-center" data-t="cta.book">Book a visit</a>
-        <div class="flex items-center justify-between text-sm text-pearl/60">
-          <span data-t="hours.short">Daily 9:00–21:00</span>
-          <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="uk">UA</button></div>
-        </div>
+        <a href="#book" class="btn btn-plum justify-center" data-t="cta.book">Book a visit</a>
+        <div class="flex items-center justify-between text-sm text-espresso/60"><span data-t="hero.hours">Every day, 9:00–21:00</span><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="uk">UA</button></div></div>
       </div>
     </div>
 
     <main id="main">
-      <!-- Hero -->
-      <section id="top" data-hero class="relative overflow-hidden bg-night text-pearl">
-        <div class="hero-glow" aria-hidden="true"></div>
-        <div class="relative mx-auto grid max-w-[1440px] grid-cols-1 gap-12 px-5 pb-10 pt-32 lg:grid-cols-12 lg:gap-8 lg:px-10 lg:pb-0 lg:pt-44">
-          <div class="lg:col-span-7 lg:pb-40">
-            <p class="hero-in flex items-center gap-3 text-sm text-pearl/70"><span class="h-px w-10 bg-moon"></span><span data-t="hero.kicker">Beauty salon in Pechersk, Kyiv</span></p>
-            <h1 data-split="load" class="mt-7 font-display text-[clamp(3.1rem,8.4vw,7.6rem)] font-light leading-[0.92] tracking-[-0.02em]" data-t="hero.title">Hair, skin &amp; nails in the heart of Pechersk</h1>
-            <p class="hero-in mt-8 max-w-md text-[17px] leading-relaxed text-pearl/70" data-t="hero.lead">Five crafts under one calm roof. Book online in under a minute, we are open every day until nine.</p>
-            <div class="hero-in mt-10 flex flex-wrap gap-3">
-              <a href="#book" class="btn btn-moon" data-magnetic data-t="cta.book">Book a visit</a>
-              <a href="#prices" class="btn btn-ghost" data-t="cta.prices">See prices</a>
+      <!-- Hero: the name as a masthead with an arched portrait set into it -->
+      <section id="top" class="relative pb-20 pt-24 lg:pb-28 lg:pt-28" aria-labelledby="hero-title">
+        <div class="mx-auto max-w-[1600px] px-4 lg:px-8">
+          <h1 id="hero-title" class="sr-only" data-t="hero.title">Lunaria, a hair, skin and nails studio in Pechersk, Kyiv</h1>
+          <div class="relative">
+            <p class="masthead hero-in" aria-hidden="true">Lunaria</p>
+            <figure class="hero-arch">
+              <img src="https://images.unsplash.com/photo-1728463087277-97c8d8c7b6a4?auto=format&fit=crop&w=900&h=1200&q=80" alt="Close-up portrait with freckles and light natural make-up" data-t-attr="alt:hero.alt" class="size-full object-cover" fetchpriority="high" />
+            </figure>
+          </div>
+          <div class="mt-10 grid grid-cols-1 gap-10 lg:mt-14 lg:grid-cols-12 lg:gap-8">
+            <p class="hero-in font-display text-[clamp(1.7rem,2.6vw,2.5rem)] leading-[1.15] lg:col-span-4" data-t="hero.sub">Hair, skin and nails studio in Pechersk, Kyiv</p>
+            <div class="hero-in lg:col-span-4 lg:col-start-9">
+              <p class="text-[17px] leading-relaxed text-espresso/70" data-t="hero.lead">Five crafts under one calm roof. We never rush between clients and never sell at the desk.</p>
+              <div class="mt-7 flex flex-wrap items-center gap-3">
+                <a href="#book" class="btn btn-plum" data-magnetic data-t="cta.book">Book a visit</a>
+                <a href="#services" class="btn btn-line" data-t="cta.prices">See prices</a>
+              </div>
+              <p class="mt-6 text-sm text-espresso/55"><span data-t="hero.hours">Every day, 9:00–21:00</span> · <span data-t="hero.where">Lypska St, 7 min from Arsenalna</span></p>
             </div>
-            <dl class="hero-in mt-14 grid max-w-xl grid-cols-3 gap-4 border-t border-pearl/15 pt-6 text-sm">
-              <div><dt class="text-pearl/50" data-t="hero.f1t">Open</dt><dd class="mt-1" data-t="hero.f1">Daily, 9–21</dd></div>
-              <div><dt class="text-pearl/50" data-t="hero.f2t">Where</dt><dd class="mt-1" data-t="hero.f2">Lypska St</dd></div>
-              <div><dt class="text-pearl/50" data-t="hero.f3t">Metro</dt><dd class="mt-1" data-t="hero.f3">Arsenalna, 7 min</dd></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Statement with small photos set into the line -->
+      <section class="border-t border-espresso/10 py-24 md:py-36" aria-label="About the studio" data-t-attr="aria-label:about.label">
+        <div class="mx-auto max-w-[1280px] px-5 lg:px-10">
+          <p class="statement" data-reveal-words>
+            <span data-t="about.p1">We opened Lunaria for people who want to leave a salon looking like themselves,</span>
+            <span class="inline-photo" aria-hidden="true"><img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=360&h=200&q=80" alt="" loading="lazy" /></span>
+            <span data-t="about.p2">only rested. No rush between clients, no sales at the desk,</span>
+            <span class="inline-photo" aria-hidden="true"><img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=360&h=200&q=80" alt="" loading="lazy" /></span>
+            <span data-t="about.p3">and a colourist who first asks how you style your hair at home.</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- Services and prices -->
+      <section id="services" class="pb-24 md:pb-36" aria-labelledby="services-title">
+        <div class="mx-auto max-w-[1600px] px-4 lg:px-8">
+          <div class="grid grid-cols-1 gap-6 border-b border-espresso/15 pb-10 lg:grid-cols-12">
+            <h2 id="services-title" data-split class="font-display text-[clamp(2.8rem,6vw,5.8rem)] leading-[1] lg:col-span-7" data-t="services.title">Services &amp; prices</h2>
+            <p class="max-w-md self-end text-espresso/65 lg:col-span-4 lg:col-start-9" data-t="services.lead">Open a category to see every service. The final price depends on hair length, we agree it before we start. Materials included.</p>
+          </div>
+          <div data-accordion data-services-list></div>
+        </div>
+        <div class="svc-float" data-svc-float aria-hidden="true"><img alt="" /></div>
+      </section>
+
+      <!-- Approach -->
+      <section class="bg-porcelain py-24 md:py-36" aria-labelledby="approach-title">
+        <div class="mx-auto grid max-w-[1600px] grid-cols-1 gap-12 px-4 lg:grid-cols-12 lg:gap-8 lg:px-8">
+          <figure class="overflow-hidden rounded-t-full lg:col-span-5" data-parallax-wrap>
+            <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1000&h=1300&q=80" alt="The salon floor with round mirrors and black chairs" data-t-attr="alt:approach.alt" class="aspect-[10/13] w-full object-cover" loading="lazy" />
+          </figure>
+          <div class="self-center lg:col-span-6 lg:col-start-7">
+            <h2 id="approach-title" data-split class="font-display text-[clamp(2.6rem,5vw,4.8rem)] leading-[1.02]" data-t="approach.title">How a visit goes</h2>
+            <dl class="mt-12 grid gap-10">
+              <div class="approach-row"><dt data-t="approach.t1">Consultation first</dt><dd data-t="approach.d1">Ten minutes at the mirror before any scissors or colour. If we think a change won't suit you, we say so.</dd></div>
+              <div class="approach-row"><dt data-t="approach.t2">Products we would use at home</dt><dd data-t="approach.d2">Professional Italian and German lines for hair and skin. We tell you what we used, and never push a jar at the desk.</dd></div>
+              <div class="approach-row"><dt data-t="approach.t3">On time, every time</dt><dd data-t="approach.d3">We plan gaps between bookings, so you are not waiting and nobody rushes your finish.</dd></div>
             </dl>
           </div>
-          <div class="relative lg:col-span-5">
-            <div class="arch hero-photo relative mx-auto aspect-[4/5] w-full max-w-[520px] overflow-hidden lg:ml-auto">
-              <img src="https://images.unsplash.com/photo-1728463087277-97c8d8c7b6a4?auto=format&fit=crop&w=1100&h=1375&q=80" alt="Close-up portrait with freckles and soft, natural make-up" data-t-attr="alt:hero.alt" class="size-full object-cover" fetchpriority="high" />
-            </div>
-            <a href="#book" class="badge absolute -left-2 bottom-10 grid size-32 place-items-center rounded-full bg-moon text-night sm:size-36 lg:-left-16 lg:bottom-24" aria-label="Book a visit" data-t-attr="aria-label:cta.book">
-              <svg class="badge-ring absolute inset-0 size-full" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="ring" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0" /></defs><text font-size="9.2" letter-spacing="2.4" fill="currentColor"><textPath href="#ring" data-t="badge">BOOK A VISIT ✦ OPEN UNTIL 21:00 ✦</textPath></text></svg>
-              <svg class="size-8" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 23 23 9M12 9h11v11" fill="none" stroke="currentColor" stroke-width="1.6" /></svg>
-            </a>
-          </div>
-        </div>
-        <p class="wordmark pointer-events-none select-none text-center font-display font-light leading-[0.78] text-pearl/[0.07]" aria-hidden="true">Lunaria</p>
-      </section>
-
-      <!-- About -->
-      <section class="relative py-24 md:py-36" aria-labelledby="about-title">
-        <div class="mx-auto grid max-w-[1440px] grid-cols-1 gap-14 px-5 lg:grid-cols-12 lg:gap-8 lg:px-10">
-          <div class="lg:col-span-6 lg:pt-10">
-            <p class="kicker" id="about-title" data-t="about.kicker">About the salon</p>
-            <p data-scrub class="mt-8 font-display text-[clamp(1.9rem,3.6vw,3.3rem)] font-light leading-[1.12]" data-t="about.text">We opened Lunaria for people who want to leave a salon looking like themselves, only rested. No rush between clients, no selling at the desk, and a colourist who first asks how you style your hair at home.</p>
-            <dl class="mt-16 grid grid-cols-3 gap-6 border-t border-ink/15 pt-8">
-              <div><dt class="sr-only" data-t="about.s1t">Opening hours</dt><dd class="font-display text-[clamp(2.2rem,4vw,3.6rem)] leading-none">9–21</dd><p class="mt-2 text-sm text-ink/60" data-t="about.s1">every day of the week</p></div>
-              <div><dt class="sr-only" data-t="about.s2t">Booking</dt><dd class="font-display text-[clamp(2.2rem,4vw,3.6rem)] leading-none" data-count="14">14</dd><p class="mt-2 text-sm text-ink/60" data-t="about.s2">days to book ahead</p></div>
-              <div><dt class="sr-only" data-t="about.s3t">Consultation</dt><dd class="font-display text-[clamp(2.2rem,4vw,3.6rem)] leading-none">0 ₴</dd><p class="mt-2 text-sm text-ink/60" data-t="about.s3">colour consultation</p></div>
-            </dl>
-          </div>
-          <div class="relative lg:col-span-5 lg:col-start-8">
-            <div data-reveal class="aspect-[4/5] overflow-hidden rounded-[28px]">
-              <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1000&h=1250&q=80" alt="The salon floor with round mirrors and black styling chairs" data-t-attr="alt:about.alt1" class="size-full object-cover" loading="lazy" />
-            </div>
-            <div class="absolute -bottom-10 -left-6 w-[46%] overflow-hidden rounded-[22px] border-[6px] border-pearl shadow-[0_30px_60px_-30px_rgba(17,20,28,.45)] lg:-left-24" data-parallax="8">
-              <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=600&h=720&q=80" alt="Skin-care products and a jade roller on a towel" data-t-attr="alt:about.alt2" class="aspect-[5/6] w-full object-cover" loading="lazy" />
-            </div>
-          </div>
         </div>
       </section>
-
-      <!-- Services -->
-      <section id="services" class="bg-night py-24 text-pearl md:py-36" aria-labelledby="services-title">
-        <div class="mx-auto max-w-[1440px] px-5 lg:px-10">
-          <div class="flex flex-wrap items-end justify-between gap-6">
-            <h2 id="services-title" data-split class="font-display text-[clamp(2.8rem,7vw,6.4rem)] font-light leading-[0.95]" data-t="services.title">What we do</h2>
-            <p class="max-w-sm text-pearl/60" data-t="services.lead">From a quick trim to a full colour change. Every price includes the stylist's time and materials.</p>
-          </div>
-          <ul data-services class="mt-16 border-t border-pearl/15" data-cursor-zone></ul>
-        </div>
-        <div class="service-float pointer-events-none fixed left-0 top-0 z-30 hidden aspect-[4/5] w-64 overflow-hidden rounded-[20px] lg:block" aria-hidden="true"><img alt="" class="size-full object-cover" /></div>
-      </section>
-
-      <!-- Marquee -->
-      <div class="marquee bg-moon py-6 text-night" style="--marquee-speed: 38s" aria-hidden="true">
-        <div class="marquee-track items-center gap-10 pr-10 font-display text-[clamp(1.8rem,3.4vw,3rem)] italic" data-marquee></div>
-        <div class="marquee-track items-center gap-10 pr-10 font-display text-[clamp(1.8rem,3.4vw,3rem)] italic" data-marquee></div>
-      </div>
 
       <!-- Team -->
       <section id="team" class="py-24 md:py-36" aria-labelledby="team-title" data-row>
-        <div class="mx-auto flex max-w-[1440px] flex-wrap items-end justify-between gap-6 px-5 lg:px-10">
-          <div>
-            <p class="kicker" data-t="team.kicker">Five specialists</p>
-            <h2 id="team-title" data-split class="mt-5 font-display text-[clamp(2.8rem,7vw,6.4rem)] font-light leading-[0.95]" data-t="team.title">The people behind the chair</h2>
-          </div>
-          <div class="flex gap-2 lg:hidden">
-            <button type="button" data-row-prev class="round-btn" aria-label="Previous" data-t-attr="aria-label:prev">←</button>
-            <button type="button" data-row-next class="round-btn" aria-label="Next" data-t-attr="aria-label:next">→</button>
-          </div>
-        </div>
-        <div data-row-track data-team class="row-track mt-14 gap-4 px-5 scroll-px-5 lg:mx-auto lg:grid lg:max-w-[1440px] lg:grid-cols-5 lg:gap-5 lg:overflow-visible lg:px-10"></div>
-      </section>
-
-      <!-- Prices -->
-      <section id="prices" class="bg-paper py-24 md:py-36" aria-labelledby="prices-title">
-        <div class="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 px-5 lg:grid-cols-12 lg:px-10">
-          <div class="lg:col-span-4">
-            <div class="lg:sticky lg:top-32">
-              <p class="kicker" data-t="prices.kicker">Price list</p>
-              <h2 id="prices-title" data-split class="mt-5 font-display text-[clamp(2.8rem,6vw,5.6rem)] font-light leading-[0.95]" data-t="prices.title">Prices</h2>
-              <p class="mt-6 max-w-xs text-ink/60" data-t="prices.lead">Final price depends on hair length and is agreed before we start. Materials are included.</p>
-              <div class="mt-10 hidden overflow-hidden rounded-[22px] lg:block" data-reveal>
-                <img data-price-photo src="https://images.unsplash.com/photo-1717160675643-53a7a2ebaa9f?auto=format&fit=crop&w=700&h=520&q=80" alt="" class="aspect-[4/3] w-full object-cover transition-opacity duration-500" loading="lazy" />
-              </div>
+        <div class="mx-auto max-w-[1600px] px-4 lg:px-8">
+          <div class="flex flex-wrap items-end justify-between gap-6">
+            <h2 id="team-title" data-split class="font-display text-[clamp(2.8rem,6vw,5.8rem)] leading-[1]" data-t="team.title">The team</h2>
+            <div class="flex gap-2">
+              <button type="button" class="round-btn" data-row-prev aria-label="Previous" data-t-attr="aria-label:team.prev">←</button>
+              <button type="button" class="round-btn" data-row-next aria-label="Next" data-t-attr="aria-label:team.next">→</button>
             </div>
           </div>
-          <div class="lg:col-span-7 lg:col-start-6" data-tabs>
-            <div role="tablist" aria-label="Categories" data-t-attr="aria-label:prices.cats" data-price-tabs class="row-track -mx-5 gap-2 px-5 md:mx-0 md:flex-wrap md:px-0"></div>
-            <div data-price-panels class="mt-8"></div>
-          </div>
         </div>
+        <div class="row-track mt-12 gap-4 px-4 lg:px-8" data-row-track data-team></div>
       </section>
 
       <!-- Work -->
-      <section id="work" class="py-24 md:py-36" aria-labelledby="work-title">
-        <div class="mx-auto max-w-[1440px] px-5 lg:px-10">
-          <div class="flex flex-wrap items-end justify-between gap-6">
-            <h2 id="work-title" data-split class="font-display text-[clamp(2.8rem,7vw,6.4rem)] font-light leading-[0.95]" data-t="work.title">Recent work</h2>
-            <p class="max-w-sm text-ink/60" data-t="work.lead">Cuts, colour and nails from the last few weeks, shot in daylight by the window.</p>
+      <section id="work" class="pb-24 md:pb-36" aria-labelledby="work-title">
+        <div class="mx-auto max-w-[1600px] px-4 lg:px-8">
+          <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
+            <h2 id="work-title" data-split class="font-display text-[clamp(2.8rem,6vw,5.8rem)] leading-[1] lg:col-span-7" data-t="work.title">Recent work</h2>
+            <p class="max-w-md self-end text-espresso/65 lg:col-span-4 lg:col-start-9" data-t="work.lead">Cuts, colour and nails from the last few weeks, shot in daylight by the window.</p>
           </div>
-          <div class="mt-14 grid grid-cols-2 gap-3 md:gap-5 lg:grid-cols-12">
-            <figure class="work-tile col-span-2 lg:col-span-5 lg:row-span-2" data-reveal><img src="https://images.unsplash.com/photo-1779350676620-fde279b1d023?auto=format&fit=crop&w=1000&h=1250&q=80" alt="A glossy blunt bob, seen from behind" data-t-attr="alt:work.a1" class="aspect-[4/5] lg:aspect-auto" loading="lazy" /></figure>
-            <figure class="work-tile lg:col-span-4" data-reveal><img src="https://images.unsplash.com/photo-1546877625-cb8c71916608?auto=format&fit=crop&w=800&h=640&q=80" alt="Long chestnut hair after a blow-dry" data-t-attr="alt:work.a2" class="aspect-square lg:aspect-[5/4]" loading="lazy" /></figure>
-            <figure class="work-tile lg:col-span-3" data-reveal><img src="https://images.unsplash.com/photo-1610992015762-45dca7fa3a85?auto=format&fit=crop&w=600&h=760&q=80" alt="Soft pink gel manicure" data-t-attr="alt:work.a3" class="aspect-square lg:aspect-[4/5]" loading="lazy" /></figure>
-            <figure class="work-tile lg:col-span-3" data-reveal><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=600&h=760&q=80" alt="Make-up artist applying lipstick with a brush" data-t-attr="alt:work.a4" class="aspect-square lg:aspect-[4/5]" loading="lazy" /></figure>
-            <figure class="work-tile lg:col-span-4" data-reveal><img src="https://images.unsplash.com/photo-1512084747998-038941f49b84?auto=format&fit=crop&w=800&h=640&q=80" alt="Light blonde hair caught in the wind" data-t-attr="alt:work.a5" class="aspect-square lg:aspect-[5/4]" loading="lazy" /></figure>
-          </div>
+          <div class="work-grid mt-12" data-work></div>
         </div>
       </section>
 
       <!-- Booking -->
-      <section id="book" class="bg-night py-24 text-pearl md:py-36" aria-labelledby="book-title">
-        <div id="booking-app" class="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 px-5 lg:grid-cols-12 lg:gap-8 lg:px-10">
+      <section id="book" class="bg-plum py-24 text-porcelain md:py-36" aria-labelledby="book-title">
+        <div id="booking-app" class="mx-auto grid max-w-[1600px] grid-cols-1 gap-12 px-4 lg:grid-cols-12 lg:gap-8 lg:px-8">
           <div class="lg:col-span-5">
             <div class="lg:sticky lg:top-32">
-              <p class="kicker kicker-dark" data-t="book.kicker">Online booking</p>
-              <h2 id="book-title" data-split class="mt-5 font-display text-[clamp(2.8rem,6vw,5.6rem)] font-light leading-[0.95]" data-t="book.title">Book your visit</h2>
-              <p class="mt-6 max-w-sm text-pearl/60" data-t="book.lead">Four short steps. We confirm every booking by phone or Telegram within 15 minutes during opening hours.</p>
-              <div class="mt-10 hidden rounded-[22px] border border-pearl/12 bg-night2 p-6 lg:block">
-                <p class="text-sm font-semibold" data-t="book.summary">Your booking</p>
+              <h2 id="book-title" data-split class="font-display text-[clamp(2.8rem,6vw,5.6rem)] leading-[1]" data-t="book.title">Book your visit</h2>
+              <p class="mt-6 max-w-sm text-porcelain/70" data-t="book.lead">Four short steps. We confirm every booking by phone or Telegram within 15 minutes during opening hours.</p>
+              <div class="mt-10 hidden rounded-[24px] bg-plum2 p-6 lg:block">
+                <p class="text-sm font-medium" data-t="book.summary">Your booking</p>
                 <dl data-summary class="mt-4 grid gap-3 text-sm"></dl>
               </div>
             </div>
           </div>
           <div class="lg:col-span-6 lg:col-start-7">
-            <div data-flow class="rounded-[28px] bg-night2 p-5 md:p-10">
-              <div class="flex items-center justify-between text-sm font-semibold"><span data-step-count>Step 1 of 4</span></div>
-              <div class="mt-3 h-[3px] overflow-hidden rounded-full bg-pearl/10"><div data-progress class="h-full origin-left bg-moon transition-transform duration-700 ease-[cubic-bezier(.16,1,.3,1)]" style="transform: scaleX(.25)"></div></div>
+            <div data-flow class="rounded-[28px] bg-plum2 p-5 md:p-10">
+              <div class="flex items-center justify-between text-sm font-medium"><span data-step-count>Step 1 of 4</span></div>
+              <div class="mt-3 h-[2px] overflow-hidden rounded-full bg-porcelain/15"><div data-progress class="h-full origin-left bg-rose transition-transform duration-700 ease-[cubic-bezier(.16,1,.3,1)]" style="transform: scaleX(.25)"></div></div>
 
               <fieldset data-step class="mt-8">
                 <legend class="font-display text-3xl" data-t="book.s1">What are we doing?</legend>
@@ -223,23 +180,23 @@
                 <div data-slots class="mt-5 grid grid-cols-3 gap-2 sm:grid-cols-4"></div>
               </fieldset>
               <div data-step class="mt-8" hidden>
-                <dl data-summary class="mb-8 grid gap-3 rounded-[18px] bg-night p-5 text-sm lg:hidden"></dl>
+                <dl data-summary class="mb-8 grid gap-3 rounded-[18px] bg-plum p-5 text-sm lg:hidden"></dl>
                 <h3 class="font-display text-3xl" data-t="book.s4">Your contacts</h3>
                 <form class="mt-6 grid gap-4" novalidate>
-                  <label class="grid gap-2 text-sm font-semibold"><span data-t="book.name">Name</span><input class="field" name="name" autocomplete="given-name" required /></label>
-                  <label class="grid gap-2 text-sm font-semibold"><span data-t="book.phone">Phone</span><input class="field" name="phone" type="tel" autocomplete="tel" placeholder="+380" pattern="^\+?[0-9\s\-()]{10,}$" required /></label>
-                  <label class="grid gap-2 text-sm font-semibold"><span data-t="book.note">Anything we should know? (optional)</span><textarea class="field min-h-24" name="note"></textarea></label>
-                  <button class="btn btn-moon mt-2 justify-center" data-t="book.confirm">Confirm booking</button>
+                  <label class="grid gap-2 text-sm font-medium"><span data-t="book.name">Name</span><input class="field" name="name" autocomplete="given-name" required /></label>
+                  <label class="grid gap-2 text-sm font-medium"><span data-t="book.phone">Phone</span><input class="field" name="phone" type="tel" autocomplete="tel" placeholder="+380" pattern="^\+?[0-9\s\-()]{10,}$" required /></label>
+                  <label class="grid gap-2 text-sm font-medium"><span data-t="book.note">Anything we should know? (optional)</span><textarea class="field min-h-24" name="note"></textarea></label>
+                  <button class="btn btn-rose mt-2 justify-center" data-t="book.confirm">Confirm booking</button>
                 </form>
               </div>
               <div class="mt-8 flex gap-2">
                 <button type="button" data-back class="btn btn-ghost" hidden data-t="book.back">Back</button>
-                <button type="button" data-next class="btn btn-moon grow justify-center disabled:pointer-events-none disabled:opacity-30 sm:grow-0 sm:px-12" data-t="book.next">Next</button>
+                <button type="button" data-next class="btn btn-rose grow justify-center disabled:pointer-events-none disabled:opacity-30 sm:grow-0 sm:px-12" data-t="book.next">Next</button>
               </div>
             </div>
-            <div data-done hidden tabindex="-1" class="rounded-[28px] bg-night2 p-6 md:p-10">
+            <div data-done hidden tabindex="-1" class="rounded-[28px] bg-plum2 p-6 md:p-10">
               <p class="font-display text-4xl" data-t="book.done">You're booked in</p>
-              <p class="mt-3 text-pearl/60" data-t="book.doneText">Our administrator will confirm within 15 minutes during opening hours.</p>
+              <p class="mt-3 text-porcelain/65" data-t="book.doneText">Our administrator will confirm within 15 minutes during opening hours. This is a demo, nothing was sent.</p>
               <dl data-done-summary class="mt-6 grid gap-3 text-sm"></dl>
             </div>
           </div>
@@ -248,63 +205,47 @@
 
       <!-- Visit -->
       <section id="visit" class="py-24 md:py-36" aria-labelledby="visit-title">
-        <div class="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 px-5 lg:grid-cols-12 lg:gap-8 lg:px-10">
+        <div class="mx-auto grid max-w-[1600px] grid-cols-1 gap-12 px-4 lg:grid-cols-12 lg:gap-8 lg:px-8">
           <div class="lg:col-span-5">
-            <p class="kicker" data-t="visit.kicker">Visit us</p>
-            <h2 id="visit-title" data-split class="mt-5 font-display text-[clamp(2.8rem,6vw,5.6rem)] font-light leading-[0.95]" data-t="visit.title">Lypska Street, Pechersk</h2>
-            <p class="mt-6 max-w-sm text-ink/60" data-t="visit.lead">A ground-floor salon with its own entrance from the street, seven minutes on foot from Arsenalna metro.</p>
-            <dl class="mt-10 grid gap-4 border-t border-ink/15 pt-6 text-[15px]">
-              <div class="flex justify-between gap-6"><dt class="text-ink/60" data-t="visit.weekdays">Monday – Friday</dt><dd>9:00–21:00</dd></div>
-              <div class="flex justify-between gap-6"><dt class="text-ink/60" data-t="visit.weekend">Saturday – Sunday</dt><dd>10:00–19:00</dd></div>
-              <div class="flex justify-between gap-6"><dt class="text-ink/60" data-t="visit.parking">Parking</dt><dd data-t="visit.parkingV">On Lypska, paid</dd></div>
+            <h2 id="visit-title" data-split class="font-display text-[clamp(2.6rem,5vw,4.8rem)] leading-[1.02]" data-t="visit.title">Lypska Street, Pechersk</h2>
+            <p class="mt-6 max-w-md text-espresso/70" data-t="visit.lead">A ground-floor salon with its own entrance from the street, seven minutes on foot from Arsenalna metro.</p>
+            <dl class="mt-10 grid max-w-md gap-4 border-t border-espresso/15 pt-6 text-[15px]">
+              <div class="flex justify-between gap-6"><dt class="text-espresso/60" data-t="visit.weekdays">Monday – Friday</dt><dd>9:00–21:00</dd></div>
+              <div class="flex justify-between gap-6"><dt class="text-espresso/60" data-t="visit.weekend">Saturday – Sunday</dt><dd>10:00–19:00</dd></div>
+              <div class="flex justify-between gap-6"><dt class="text-espresso/60" data-t="visit.parking">Parking</dt><dd data-t="visit.parkingV">On Lypska, paid</dd></div>
             </dl>
             <div class="mt-10 flex flex-wrap gap-3">
-              <a class="btn btn-ink" href="https://www.openstreetmap.org/search?query=Lypska%20Street%20Kyiv" target="_blank" rel="noopener" data-t="visit.route">Get directions</a>
+              <a class="btn btn-plum" href="https://www.openstreetmap.org/search?query=Lypska%20Street%20Kyiv" target="_blank" rel="noopener" data-t="visit.route">Get directions</a>
               <a class="btn btn-line" href="mailto:hello@lunaria.example" data-t="visit.write">Write to us</a>
             </div>
           </div>
-          <div class="lg:col-span-6 lg:col-start-7">
-            <div class="map relative aspect-[4/3] overflow-hidden rounded-[28px] bg-night" aria-hidden="true">
-              <svg class="absolute inset-0 size-full" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
-                <g fill="none" stroke="#2a3142" stroke-width="10" stroke-linecap="round"><path d="M-20 210 C80 190 140 120 230 110 S360 60 430 40" /><path d="M60 -20 L120 330" /><path d="M250 -20 C240 80 270 180 300 330" /></g>
-                <g fill="none" stroke="#222837" stroke-width="5"><path d="M-20 80 L420 140" /><path d="M-20 270 L420 230" /><path d="M170 -20 L190 330" /><path d="M330 -20 L360 330" /></g>
-                <path d="M0 300 C60 250 90 260 140 300 Z" fill="#1c2a28" /><path d="M300 0 C330 40 380 50 400 30 V0 Z" fill="#1c2a28" />
-              </svg>
-              <div class="absolute left-[54%] top-[44%] -translate-x-1/2 -translate-y-full">
-                <span class="pin grid size-14 place-items-center rounded-full bg-moon text-night shadow-[0_0_0_12px_rgba(214,185,140,.18)]"><svg class="size-7" viewBox="0 0 32 32"><defs><mask id="crescent2"><rect width="32" height="32" fill="#fff" /><circle cx="21" cy="12" r="10" fill="#000" /></mask></defs><circle cx="16" cy="16" r="12" fill="currentColor" mask="url(#crescent2)" /></svg></span>
-              </div>
-              <div class="absolute bottom-5 left-5 rounded-full bg-pearl px-4 py-2 text-sm font-semibold text-night" data-t="visit.pin">Lunaria · Lypska St</div>
-            </div>
-          </div>
+          <figure class="overflow-hidden rounded-[28px] lg:col-span-6 lg:col-start-7">
+            <img src="https://images.unsplash.com/photo-1717160675643-53a7a2ebaa9f?auto=format&fit=crop&w=1100&h=900&q=80" alt="A client having her hair washed at the basin" data-t-attr="alt:visit.alt" class="aspect-[11/9] w-full object-cover" loading="lazy" />
+          </figure>
         </div>
       </section>
     </main>
 
-    <!-- Footer -->
-    <footer class="bg-night text-pearl">
-      <div class="mx-auto max-w-[1440px] px-5 pt-20 lg:px-10">
-        <div class="grid grid-cols-1 gap-12 md:grid-cols-12">
-          <div class="md:col-span-5">
-            <p class="font-display text-[clamp(2.2rem,4vw,3.6rem)] font-light leading-[1.02]" data-t="footer.title">Come as you are, leave rested.</p>
-            <a href="#book" class="btn btn-moon mt-8" data-t="cta.book">Book a visit</a>
-          </div>
-          <div class="grid grid-cols-2 gap-8 text-sm md:col-span-6 md:col-start-7 md:grid-cols-3">
-            <div><p class="text-pearl/50" data-t="footer.visit">Visit</p><p class="mt-3 leading-relaxed" data-t="footer.address">Lypska St, Pechersk<br />Kyiv</p></div>
-            <div><p class="text-pearl/50" data-t="footer.explore">Explore</p><ul class="mt-3 grid gap-2"><li><a class="link" href="#services" data-t="nav.services">Services</a></li><li><a class="link" href="#prices" data-t="nav.prices">Prices</a></li><li><a class="link" href="#team" data-t="nav.team">Team</a></li></ul></div>
-            <div><p class="text-pearl/50" data-t="footer.lang">Language</p><div class="lang mt-3" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="uk">UA</button></div></div>
+    <footer class="bg-espresso text-porcelain">
+      <div class="mx-auto max-w-[1600px] px-4 pb-8 pt-20 lg:px-8">
+        <div class="grid grid-cols-1 gap-10 md:grid-cols-12">
+          <p class="font-display text-[clamp(2rem,3.6vw,3.4rem)] leading-[1.1] md:col-span-6" data-t="footer.title">Come as you are, leave rested.</p>
+          <div class="grid grid-cols-2 gap-8 text-sm md:col-span-5 md:col-start-8 md:grid-cols-3">
+            <div><p class="text-porcelain/50" data-t="footer.visit">Address</p><p class="mt-3 leading-relaxed" data-t="footer.address">Lypska St, Pechersk<br />Kyiv</p></div>
+            <div><p class="text-porcelain/50" data-t="footer.explore">Explore</p><ul class="mt-3 grid gap-2"><li><a class="link" href="#services" data-t="nav.services">Services</a></li><li><a class="link" href="#team" data-t="nav.team">Team</a></li><li><a class="link" href="#book" data-t="cta.book">Book a visit</a></li></ul></div>
+            <div><p class="text-porcelain/50" data-t="footer.lang">Language</p><div class="lang lang-dark mt-3" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="uk">UA</button></div></div>
           </div>
         </div>
-        <p class="wordmark mt-16 select-none text-center font-display font-light leading-[0.78] text-pearl/90" aria-hidden="true">Lunaria</p>
-        <div class="flex flex-col gap-3 border-t border-pearl/15 py-6 text-xs text-pearl/50 md:flex-row md:items-center md:justify-between">
+        <p class="masthead masthead-foot mt-16" aria-hidden="true">Lunaria</p>
+        <div class="mt-6 flex flex-col gap-3 border-t border-porcelain/12 pt-6 text-xs text-porcelain/55 md:flex-row md:items-center md:justify-between">
           <p>© <span data-year>2026</span> Lunaria. <span data-t="footer.demo">Demo website. Lunaria is a fictional salon, photos from Unsplash.</span></p>
-          <p><span data-t="footer.by">Design and development:</span> <a class="link text-pearl/80" href="https://andriiafanasiev.github.io/portfolio/" data-t="footer.name">Andrii Levchenko</a></p>
+          <p><span data-t="footer.by">Design and development:</span> <a class="link text-porcelain/85" href="https://andriiafanasiev.github.io/portfolio/" data-t="footer.name">Andrii Levchenko</a></p>
         </div>
       </div>
     </footer>
 
-    <!-- Sticky booking on phones -->
     <div data-sticky-cta="#book" class="fixed inset-x-4 bottom-4 z-40 md:hidden">
-      <a href="#book" class="btn btn-moon w-full justify-center shadow-[0_20px_40px_-12px_rgba(0,0,0,.5)]" data-t="cta.book">Book a visit</a>
+      <a href="#book" class="btn btn-plum w-full justify-center shadow-[0_20px_40px_-12px_rgba(94,48,54,.55)]" data-t="cta.book">Book a visit</a>
     </div>
   </body>
 </html>

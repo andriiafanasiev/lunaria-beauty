@@ -78,7 +78,7 @@ export function initBooking() {
     masterList.innerHTML =
       `<label class="option">
         <input type="radio" name="master" value="any" class="peer sr-only" ${state.master === 'any' ? 'checked' : ''} />
-        <span class="option-box"><span class="grid size-12 shrink-0 place-items-center rounded-full bg-moon/30 text-lg" aria-hidden="true">✦</span><span class="grow"><span class="block font-semibold">${L('Anyone available', 'Будь-хто вільний')}</span><span class="block text-sm opacity-60">${L('We will match a stylist to your time', 'Підберемо майстра під ваш час')}</span></span></span>
+        <span class="option-box"><span class="grid size-12 shrink-0 place-items-center rounded-full bg-rose/30 text-lg" aria-hidden="true">✦</span><span class="grow"><span class="block font-semibold">${L('Anyone available', 'Будь-хто вільний')}</span><span class="block text-sm opacity-60">${L('We will match a stylist to your time', 'Підберемо майстра під ваш час')}</span></span></span>
       </label>` +
       list
         .map(
