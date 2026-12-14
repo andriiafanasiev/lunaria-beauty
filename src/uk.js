@@ -82,4 +82,5 @@ export const uk = {
   'footer.lang': 'Мова',
   'footer.demo': 'Демо-сайт. Lunaria вигаданий салон, фото з Unsplash.',
   'footer.by': 'Дизайн і розробка:',
+  'footer.name': 'Андрій Левченко',
 };
